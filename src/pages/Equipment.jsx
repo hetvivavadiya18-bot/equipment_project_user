@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { getEquipment, getCategories } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = "https://equipment-project-backend-1.onrender.com";
 
 export default function Equipment() {
   const [equipment, setEquipment] = useState([]);
@@ -69,7 +69,7 @@ export default function Equipment() {
         <div
           className="breadcrumbs-area bg_cover"
           style={{
-            backgroundImage: "url(/assets/images/bg/breadcrumbs-bg-1.jpg)",
+            backgroundImage: "url(../assets/images/bg/breadcrumbs-bg-1.jpg)",
             backgroundSize: "cover",
             backgroundPosition: "center",
             padding: "80px 0",
